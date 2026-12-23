@@ -34,13 +34,15 @@ const del = "delete"
 const container  = document.getElementById("cards")
 const deleteButton = document.querySelector(".delete")
 
-container.innerHTML = delib.map(books => `
+container.innerHTML = delib.map(books =>`
     <div class="card">
-        <h3>${books.author}</h3>
-        <p>${books.title}</p>
-        <p>${books.pages}</p>
-        <p> ${books.id}</p>
-        <div><button class="delete">${del}</button></div
+        <div class="inn">
+            <h3>${books.author}</h3>
+            <p>${books.title}</p>
+            <p>${books.pages}</p>
+            <p> ${books.id}</p>
+            <div><button class="delete">${del}</button></div>
+        </div>
     </div>
 `).join("")
 

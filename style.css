@@ -8,3 +8,25 @@ h1 {
     font-size: 34;
     font-weight: 400;
 }
+
+.card {
+    display: flex;
+    background-color: yellow;
+    border-radius: 2rem;
+    padding: 16px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+   
+    
+   
+   
+}
+
+#cards {
+   display: flex;   
+   align-items: center;
+   justify-content: center;
+   gap: 1.5rem;
+   padding-bottom: 1rem;
+}

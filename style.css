@@ -11,7 +11,8 @@ h1 {
 
 .card {
     display: flex;
-    background-color: yellow;
+    background-color: navy;
+    color: white;
     border-radius: 2rem;
     padding: 16px;
     align-items: center;
@@ -30,3 +31,14 @@ h1 {
    gap: 1.5rem;
    padding-bottom: 1rem;
 }
+
+.delete , button {
+    height: 2rem;
+    width: 6rem;
+    border-radius: 1.5rem;
+    border:0px;
+    background-color: antiquewhite;
+
+}
+
+

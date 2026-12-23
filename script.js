@@ -1,9 +1,10 @@
 const delib = [];
 
-function Book(title, pages, author) {
+function Book(title, pages, author, id=crypto.randomUUID()) {
     this.title  = title
     this.pages = pages
     this.author=author
+    this.id = id
 }
 
 function addToLib (book) {
@@ -28,4 +29,23 @@ function displayBooks (){
 
 displayBooks()
 
+const del = "delete"
+
+const container  = document.getElementById("cards")
+const deleteButton = document.querySelector(".delete")
+
+container.innerHTML = delib.map(books => `
+    <div class="card">
+        <h3>${books.author}</h3>
+        <p>${books.title}</p>
+        <p>${books.pages}</p>
+        <p> ${books.id}</p>
+        <div><button class="delete">${del}</button></div
+    </div>
+`).join("")
+
+
+deleteButton.addEventListener('click', ()=> {
+    
+})
 

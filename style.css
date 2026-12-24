@@ -55,4 +55,9 @@ body{
 
 }
 
+.card-but {
+    display: flex;
+    gap: 2rem;
+}
+
 

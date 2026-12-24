@@ -1,10 +1,17 @@
 const delib = [];
 
-function Book(title, pages, author, id=crypto.randomUUID()) {
+function Book(title, pages, author, read=false, id=crypto.randomUUID()) {
     this.title  = title
     this.pages = pages
     this.author=author
     this.id = id
+    this.read = read
+}
+
+Book.prototype.isRead = function(){
+    this.read = !this.read
+    console.log(this.read)
+    return this.read
 }
 
 function addToLib (book) {
@@ -75,7 +82,10 @@ function displayLib(){
             <h3>${books.author}</h3>
             <p>${books.title}</p>
             <p>${books.pages}</p>
+            <div class = card-but>
             <div><button  onclick="deleteBook(${index})" class="delete">${del}</button></div>
+            <div><button>${books.read}</button></div>
+            </div>
         </div>
     </div>
 `).join("")

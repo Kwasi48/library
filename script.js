@@ -40,14 +40,19 @@ container.innerHTML = delib.map(books =>`
             <h3>${books.author}</h3>
             <p>${books.title}</p>
             <p>${books.pages}</p>
-            <p> ${books.id}</p>
             <div><button class="delete">${del}</button></div>
         </div>
     </div>
 `).join("")
 
 
-deleteButton.addEventListener('click', ()=> {
+// deleteButton.addEventListener('click', ()=> {
     
-})
+// })
+
+
+
+
+vis = delib[0]
+console.log(vis.title, vis.author)
 

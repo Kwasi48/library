@@ -10,8 +10,6 @@ function Book(title, pages, author, read=false, id=crypto.randomUUID()) {
 
 Book.prototype.isRead = function(){
     this.read = !this.read
-    console.log(this.read)
-    return this.read
 }
 
 function addToLib (book) {
@@ -76,20 +74,18 @@ bookForm.addEventListener('submit', (event) => {
 
 function displayLib(){
     container,innerHTML = ''
-    container.innerHTML = delib.map((books, index) =>`
-    <div class="card">
-        <div class="inn">
-            <h3>${books.author}</h3>
-            <p>${books.title}</p>
-            <p>${books.pages}</p>
-            <div class = card-but>
-            <div><button  onclick="deleteBook(${index})" class="delete">${del}</button></div>
-            <div><button>${books.read}</button></div>
-            </div>
-        </div>
-    </div>
-`).join("")
+    delib.forEach((book, index) => {
+        const card = document.createElement('div');
+        card.classList.add('card');
+
+        const 
+    })
 }
+
+
+
+
+
 
 function deleteBook (index){
     delib.splice(index, 1)
@@ -97,7 +93,7 @@ function deleteBook (index){
 }
 
 displayBooks()
-displayLib()
+ 
 // deleteButton.addEventListener('click', ()=> {
     
 // })
